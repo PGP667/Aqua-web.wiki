@@ -1,6 +1,0 @@
-== Le suivi personalisé == 
-Le suivi personnalisé se fera a partir de different parametre de votre vie.
-
-Comme votre lieu de vie on vas vous localiser pour savoir dans quelle climat vous vivez, si vous etes a un endoit plus ou moins chaud il vous faudras plus ou moins boire.
-Votre niveau d'activiter vas aussi etre pris en compte, si vous avez un travaille sedandaire vous aurais moins besoin de boire q'une personne qui en activiter toute la journée.
-
