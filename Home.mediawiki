@@ -6,7 +6,9 @@
 
 * Suivi de l'hydratation basé sur vos données de santé (âge, poids, niveau d'activité).
 * Calcul personnalisé de la consommation d'eau quotidienne recommandée.
-* Interface simple et intuitive pour suivre votre consommation d'eau au fil du temps.
+* Interface simple et intuitive pour suivre votre consommation d'eau au fil du temps. 
+
+Pour voir les prochaines fonctionnalités, consultez [[Fonctionnalités futures]]
 
 == Comment ça marche ? ==
 
