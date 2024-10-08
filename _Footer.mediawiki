@@ -1,0 +1,21 @@
+== Footer ==
+<div style="background-color:#007bff; color:#fff; padding:20px; text-align:center;">
+    <h3 style="margin: 0;">Aqua - Restez Hydraté</h3>
+    <p style="margin: 5px 0;">&copy; 2024 Aqua. Tous droits réservés.</p>
+    
+    <h4 style="margin: 10px 0;">Liens Importants</h4>
+    <ul style="list-style-type:none; padding:0;">
+        <li><a href="[[Politique de confidentialité|Politique de confidentialité]]" style="color:#fff; text-decoration:none;">Politique de confidentialité</a></li>
+        <li><a href="[[Conditions d'utilisation|Conditions d'utilisation]]" style="color:#fff; text-decoration:none;">Conditions d'utilisation</a></li>
+        <li><a href="[[À propos|À propos]]" style="color:#fff; text-decoration:none;">À propos de Aqua</a></li>
+    </ul>
+
+    <h4 style="margin: 10px 0;">Suivez-nous</h4>
+    <ul style="list-style-type:none; padding:0;">
+        <li><a href="https://www.facebook.com/YourPage" style="color:#fff; text-decoration:none;">Facebook</a></li>
+        <li><a href="https://twitter.com/YourPage" style="color:#fff; text-decoration:none;">Twitter</a></li>
+        <li><a href="https://www.instagram.com/YourPage" style="color:#fff; text-decoration:none;">Instagram</a></li>
+    </ul>
+    
+    <p style="margin: 5px 0;">Contactez-nous : <a href="mailto:contact@aqua.com" style="color:#fff; text-decoration:none;">contact@aqua.com</a></p>
+</div>
