@@ -1,0 +1,43 @@
+= Bienvenue sur Aqua =
+
+'''Aqua''' est une plateforme conçue pour vous aider à suivre votre consommation d'eau et à maintenir une bonne hydratation. Notre objectif est de vous encourager à boire suffisamment d'eau en fonction de vos données personnelles.
+
+== Fonctionnalités principales ==
+
+* Suivi de l'hydratation basé sur vos données de santé (âge, poids, niveau d'activité).
+* Calcul personnalisé de la consommation d'eau quotidienne recommandée.
+* Interface simple et intuitive pour suivre votre consommation d'eau au fil du temps.
+
+== Comment ça marche ? ==
+
+Aqua vous permet de saisir vos informations personnelles afin de calculer vos besoins quotidiens en eau. Voici comment le système adapte ses recommandations :
+* Vous entrez votre âge, poids et niveau d'activité physique.
+* Le système utilise une formule de base pour calculer la quantité d'eau nécessaire.
+* Le niveau d'activité ajuste cette recommandation : plus vous êtes actif, plus vous avez besoin de boire.
+
+== Suivi personnalisé ==
+
+[[Formulaire de suivi d'hydratation]]
+
+Remplissez ce formulaire pour recevoir des recommandations d'hydratation personnalisées :
+* Âge
+* Poids
+* Niveau d'activité (Sédentaire, Modérément actif, Actif, Très actif)
+
+Une fois ces informations fournies, Aqua calculera votre consommation d'eau recommandée.
+----
+
+== Rappels d'hydratation ==
+Pour rester hydraté(e), nous vous recommandons :
+* Boire un verre d'eau au réveil.
+* Boire avant et après chaque repas.
+* Boire régulièrement tout au long de la journée, surtout si vous faites du sport.
+
+----
+
+= Recommandations supplémentaires =
+
+* Si vous vivez dans un climat chaud, pensez à augmenter votre consommation d'eau.
+* L'hydratation est essentielle pour votre concentration et votre énergie.
+
+----
