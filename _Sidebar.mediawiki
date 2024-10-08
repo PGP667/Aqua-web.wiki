@@ -6,39 +6,9 @@
 |-
 | [[Home|🏠 Accueil]]
 |-
-| [[Fonctionnalités|🚀 Fonctionnalités]]
+| [[Fonctionnalités futures|🚀 Fonctionnalités]]
 |-
-| [[Gourde Intelligente|💧 Gourde Intelligente]]
+| [[Gourde Intelligente Aqua |💧 Gourde Intelligente]]
 |-
-| [[Application Mobile|📱 Application Mobile]]
+| [[Comment a marche ?|🔧 Comment Ça Marche]]
 |-
-| [[Comment Ça Marche|🔧 Comment Ça Marche]]
-|-
-| [[FAQ|❓ FAQ]]
-|-
-| [[Contact|📞 Contactez-nous]]
-|-
-| style="background-color:#007bff; color:#fff; padding:10px;" | '''Mon Compte'''
-|-
-| [[Connexion|🔑 Connexion]]
-|-
-| [[S'inscrire|📝 S'inscrire]]
-|-
-| [[Paramètres|⚙️ Paramètres du Compte]]
-|-
-| [[Amis|👥 Système d'Amis]]
-|-
-| style="background-color:#007bff; color:#fff; padding:10px;" | '''Suivi'''
-|-
-| [[Suivi de l'Hydratation|📊 Mon Suivi d'Hydratation]]
-|-
-| [[Historique|📅 Historique]]
-|-
-| [[Défis|🏆 Mes Défis]]
-|-
-| style="background-color:#007bff; color:#fff; padding:10px;" | '''Aide et Assistance'''
-|-
-| [[Support|📧 Assistance]]
-|-
-| [[Guide de l'utilisateur|📘 Guide de l'Utilisateur]]
-|}
