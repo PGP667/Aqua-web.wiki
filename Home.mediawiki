@@ -36,6 +36,8 @@ Pour rester hydraté(e), nous vous recommandons :
 * Boire avant et après chaque repas.
 * Boire régulièrement tout au long de la journée, surtout si vous faites du sport.
 
+Pour voir plus en profondeur le fonctionement des rappels, consultez [[Rappels Intelligents]]
+
 ----
 
 = Recommandations supplémentaires =
