@@ -30,6 +30,12 @@ Remplissez ce formulaire pour recevoir des recommandations d'hydratation personn
 Une fois ces informations fournies, Aqua calculera votre consommation d'eau recommandée.
 ----
 
+== La Gourde Intelligente Aqua ==
+
+Aqua propose également une intégration avec une '''gourde intelligente''', spécialement conçue pour suivre et optimiser la consommation d'eau des utilisateurs en temps réel. Connectée à l'application via Bluetooth, cette gourde mesure précisément la quantité d'eau consommée et envoie automatiquement ces informations à Aqua pour un suivi encore plus précis. Grâce à des notifications lumineuses discrètes et des vibrations, elle rappelle à l'utilisateur de boire sans avoir besoin de consulter son téléphone. Avec son design ergonomique et ses capteurs de pointe, la gourde intelligente Aqua devient un compagnon essentiel pour maintenir une hydratation optimale au quotidien, tout en s'intégrant harmonieusement dans la routine de l'utilisateur. en savoir plus [[Gourde intelligente Aqua]]
+
+----
+
 == Rappels d'hydratation ==
 Pour rester hydraté(e), nous vous recommandons :
 * Boire un verre d'eau au réveil.
