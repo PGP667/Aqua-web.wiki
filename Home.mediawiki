@@ -16,6 +16,7 @@ Aqua vous permet de saisir vos informations personnelles afin de calculer vos be
 * Vous entrez votre âge, poids et niveau d'activité physique.
 * Le système utilise une formule de base pour calculer la quantité d'eau nécessaire.
 * Le niveau d'activité ajuste cette recommandation : plus vous êtes actif, plus vous avez besoin de boire.
+Pour en savoir plus, consultez [[Comment ça marche ?]]
 
 == Suivi personnalisé ==
 
