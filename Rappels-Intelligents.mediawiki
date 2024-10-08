@@ -1,0 +1,92 @@
+= Fonctionnement des Rappels Intelligents dans Aqua =
+
+L'une des fonctionnalités clés d'Aqua est l'envoi de '''rappels personnalisés et intuitifs''' pour aider les utilisateurs à atteindre leurs objectifs d'hydratation tout au long de la journée. Ces rappels ne sont pas simplement des notifications génériques ; ils sont conçus pour s'adapter aux '''habitudes de chaque utilisateur''', à son emploi du temps et à son environnement. Cette section explique en détail comment nous allons aborder ce défi et proposer une solution ergonomique et efficace.
+
+== 1. Comprendre les habitudes des utilisateurs ==
+
+=== a. Analyse des schémas de consommation ===
+Aqua collecte des données sur les habitudes de consommation d'eau des utilisateurs au fil du temps. Grâce à cette analyse :
+* Nous identifions les moments de la journée où l'utilisateur consomme le plus et le moins d'eau.
+* Nous repérons les périodes d'inactivité hydrique (par exemple, le matin ou l'après-midi) et nous les utilisons pour programmer des rappels pertinents.
+
+Exemple :
+* Si un utilisateur boit fréquemment de l'eau après 12h00, mais rarement avant, Aqua enverra des rappels matinaux pour encourager une hydratation plus régulière.
+
+=== b. Personnalisation en fonction de la routine quotidienne ===
+Aqua tient compte de la routine quotidienne de chaque utilisateur. Par exemple :
+* '''Horaires de travail ou d'études''' : Si l'utilisateur est au bureau ou en cours, Aqua enverra des rappels discrets, pour éviter de le perturber.
+* '''Activités physiques''' : Si un utilisateur pratique une activité sportive régulière, Aqua ajustera les rappels pour les moments précédant et suivant les séances d'exercice, où les besoins en hydratation augmentent.
+
+=== c. Fréquence et ajustement dynamique des rappels ===
+Les rappels d'Aqua sont '''dynamiquement ajustés''' pour éviter de surcharger l'utilisateur :
+* Si un utilisateur boit régulièrement aux heures recommandées, la fréquence des rappels sera réduite.
+* Si des périodes de déshydratation sont détectées, la fréquence des rappels augmentera progressivement, mais de manière non intrusive.
+
+== 2. Rappels basés sur des facteurs contextuels ==
+
+=== a. Météo et environnement ===
+La météo influence directement la quantité d'eau qu'une personne doit consommer. Aqua intègre des informations météorologiques pour ajuster les rappels :
+* En période de chaleur intense, Aqua envoie des notifications plus fréquentes et insiste sur l'importance de rester hydraté.
+* En période froide ou lorsque l'humidité est élevée, Aqua adapte les rappels pour tenir compte de la diminution de la sensation de soif.
+
+Par exemple, un utilisateur dans une zone chaude recevra un rappel spécifique le matin lui suggérant de s'hydrater plus que d'habitude, avant de sortir.
+
+=== b. Localisation géographique ===
+Les besoins en hydratation varient également en fonction de la localisation géographique (altitude, climat, etc.). Aqua utilise la géolocalisation pour ajuster les rappels en fonction de la région où se trouve l'utilisateur :
+* Une personne vivant à une altitude élevée ou dans une région sèche recevra plus de rappels qu'une personne dans une région humide au niveau de la mer.
+
+=== c. Synchronisation avec l’emploi du temps ===
+Aqua s'intègre avec les calendriers des utilisateurs (via des API comme Google Calendar, Apple Calendar) pour ajuster les rappels en fonction de leurs événements quotidiens :
+* Avant une réunion importante ou un cours, Aqua enverra un rappel pour encourager une hydratation préalable.
+* Aqua peut également éviter d'envoyer des rappels pendant des moments où l'utilisateur est occupé ou en déplacement (par exemple, pendant un trajet en voiture ou une réunion longue).
+
+== 3. Implémentation ergonomique des rappels ==
+
+=== a. Personnalisation et ergonomie ===
+Pour que les rappels soient à la fois efficaces et non invasifs, Aqua propose une personnalisation complète des notifications :
+* '''Choix des sons de notification''', vibrer ou non, selon les préférences de l'utilisateur.
+* '''Personnalisation des messages''' : L'utilisateur peut choisir entre des rappels simples et directs, ou des messages plus ludiques et engageants.
+
+Exemples :
+* Rappel simple : "N’oublie pas de boire un verre d’eau !"
+* Rappel ludique : "Ton corps t'appelle ! Un verre d'eau pour rester en forme."
+
+=== b. Adaptation en fonction du niveau d'engagement ===
+Les utilisateurs d'Aqua ont des niveaux d'engagement différents :
+* Les débutants recevront des rappels plus fréquents, avec des encouragements pour former une routine hydratante.
+* Les utilisateurs avancés, ayant déjà une bonne maîtrise de leur hydratation, recevront des rappels plus espacés et plus subtils.
+
+=== c. Intégration discrète dans la journée ===
+Les rappels d'Aqua sont intelligents et discrets pour ne pas perturber la journée de l'utilisateur :
+* Par exemple, Aqua pourrait envoyer des rappels pendant les pauses naturelles de la journée, comme juste avant le déjeuner ou après une session de travail, quand l'utilisateur est plus susceptible de prendre un moment pour boire.
+
+=== d. Ludification et engagement ===
+Aqua propose également des rappels gamifiés pour rendre le suivi de l'hydratation plus engageant :
+* '''Défis quotidiens''': Aqua pourrait proposer des petits défis hydriques ("Bois 3 verres d’eau avant 14h et gagne un badge !").
+* '''Progression en temps réel''': Les rappels incluront des statistiques de progression ("Il ne te reste plus que 500 ml à boire pour atteindre ton objectif !").
+
+== 4. Implémentation technique des rappels ==
+
+=== a. Algorithme de calcul des rappels ===
+Le système de rappels repose sur un algorithme qui tient compte de plusieurs facteurs, comme le profil de l’utilisateur (habitudes, niveau d’activité, etc.) et les données en temps réel (météo, localisation, etc.). Voici les étapes principales :
+* Collecte des données de base (âge, poids, activité).
+* Analyse des habitudes de consommation sur plusieurs jours.
+* Intégration des données contextuelles (météo, localisation).
+* Ajustement dynamique des notifications en fonction des résultats de l'analyse.
+
+L'algorithme sera capable d’apprendre et de s’adapter aux changements dans la routine de l'utilisateur.
+
+=== b. Utilisation des APIs et services externes ===
+Aqua utilise plusieurs APIs pour enrichir l'expérience des rappels :
+* API de météo pour ajuster les rappels en fonction de la température et de l'humidité.
+* API de localisation pour déterminer l’altitude et le climat local.
+* API de calendrier pour éviter d'envoyer des notifications pendant des événements importants ou des moments inappropriés.
+
+=== c. Notifications push et intelligence artificielle ===
+Grâce aux notifications push, Aqua enverra des rappels directement sur les appareils mobiles de l'utilisateur, avec une grande réactivité. Nous envisageons également l'utilisation de l'intelligence artificielle (IA) pour affiner les rappels :
+* L'IA pourrait apprendre les préférences de l'utilisateur et ajuster automatiquement la fréquence et le ton des rappels.
+* Des modèles prédictifs pourraient anticiper les périodes de déshydratation en fonction de l'historique de l'utilisateur.
+
+== Conclusion ==
+
+Les rappels dans Aqua sont conçus pour être '''intelligents, personnalisés et intuitifs'''. En tenant compte des habitudes de chaque utilisateur, de la météo, de la géolocalisation et de l'emploi du temps, Aqua s'adapte à chaque profil pour fournir des notifications pertinentes et bien placées. L'objectif est de maximiser l'engagement des utilisateurs tout en minimisant les interruptions, en s'assurant que chacun reste hydraté tout au long de la journée sans se sentir envahi par des rappels non désirés. Grâce à l'ergonomie et à la ludification, Aqua transforme la gestion de l'hydratation en une expérience agréable et motivante.
