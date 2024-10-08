@@ -1,8 +1,4 @@
-== Sidebar ==
 {|
-! class="wikitable" style="width:250px; background-color:#e6f7ff; padding:10px; border: 1px solid #007bff; border-radius: 5px;" | 
-
-! style="background-color:#007bff; color:#fff; padding:10px;" | '''Navigation'''
 |-
 | [[Home|🏠 Accueil]]
 |-
