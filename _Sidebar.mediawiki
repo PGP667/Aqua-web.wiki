@@ -2,10 +2,10 @@
 |-
 | [[Home|🏠 Accueil]]
 |-
+| [[Comment ça marche ?|🔧 Comment Ça Marche]]
+|-
 | [[Fonctionnalités futures|🚀 Fonctionnalités]]
 |-
 | [[Gourde Intelligente Aqua |💧 Gourde Intelligente]]
-|-
-| [[Comment ça marche ?|🔧 Comment Ça Marche]]
 |-
 |}
