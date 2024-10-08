@@ -2,7 +2,7 @@
 
 '''Aqua''' est une plateforme conçue pour vous aider à suivre votre consommation d'eau et à maintenir une bonne hydratation. Notre objectif est de vous encourager à boire suffisamment d'eau en fonction de vos données personnelles.
 
-== Fonctionnalités principales ==
+== Fonctionnalités ==
 
 * Suivi de l'hydratation basé sur vos données de santé (âge, poids, niveau d'activité).
 * Calcul personnalisé de la consommation d'eau quotidienne recommandée.
