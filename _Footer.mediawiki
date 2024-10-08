@@ -1,4 +1,3 @@
-== Footer ==
 <div style="background-color:#007bff; color:#fff; padding:20px; text-align:center;">
     <h3 style="margin: 0;">Aqua - Don't Forget To Drink</h3>
     <p style="margin: 5px 0;">&copy; 2023 - 2024 Aqua. Tous droits réservés</p>
