@@ -63,27 +63,7 @@ Les algorithmes de l’application Aqua analysent les données de consommation t
 
 En conséquence, Aqua peut proposer des conseils personnalisés pour améliorer l'hydratation en fonction des habitudes individuelles de chaque utilisateur.
 
-== 4. Intégration Ergonomique dans l'Expérience Utilisateur ==
-
-=== a. Personnalisation des notifications et rappels ===
-Via l'application Aqua, l'utilisateur peut personnaliser les notifications et les rappels envoyés par la gourde. Il peut ajuster :
-* La fréquence des rappels en fonction de ses préférences.
-* Le type de notifications (vibration, LEDs, ou les deux).
-* Le moment de la journée où les rappels sont les plus pertinents (matin, après-midi, soirée).
-
-Ces options de personnalisation garantissent que les rappels ne sont pas intrusifs, mais adaptés au rythme de vie de chaque utilisateur.
-
-=== b. Ludification et suivi des progrès ===
-Aqua encourage une hydratation régulière via des mécanismes de '''ludification''' intégrés à l'application. Par exemple, la gourde intelligente peut participer à des défis quotidiens proposés par l'application :
-* L’utilisateur peut recevoir des récompenses virtuelles (badges, points) en atteignant des objectifs quotidiens ou hebdomadaires d’hydratation.
-* Le suivi des progrès sur l'application est instantané, grâce à la synchronisation avec la gourde.
-
-Cela transforme la gestion de l'hydratation en une expérience ludique et engageante.
-
-=== c. Compatibilité multi-plateformes ===
-La gourde intelligente est compatible avec divers appareils (iOS, Android) via l'application Aqua, et elle peut être utilisée avec d'autres gadgets connectés. Cette compatibilité permet une intégration fluide dans l'écosystème numérique de l'utilisateur.
-
-== 5. Futurs Développements ==
+== 4. Futurs Développements ==
 
 === a. Intégration de nouveaux capteurs ===
 Aqua prévoit de lancer une version future de la gourde avec des capteurs supplémentaires pour suivre d'autres paramètres de santé, tels que :
